@@ -23,7 +23,7 @@
     "gulp-strip-debug": "^6.0.0",
     "gulp-terser": "^2.0.1",
     "prettier": "^3.2.4",
-    "terser": "^5.27.0"
+    "terser": "^5.51.3"
   },
   "dependencies": {
     "lodash.merge": "^4.6.2",
